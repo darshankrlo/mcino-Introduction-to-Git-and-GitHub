@@ -1,0 +1,7 @@
+$ git branch -avv
+* bug-fix-revert                ae1fd98 [origin/bug-fix-revert] Add revert workflow demonstration
+  bug-fix-typo                  618835d Fix typo in README
+  main                          618835d [origin/main: ahead 1] Fix typo in README
+  remotes/origin/HEAD           -> origin/main
+  remotes/origin/bug-fix-revert ae1fd98 Add revert workflow demonstration
+  remotes/origin/main           9a4752b Complete GitHub UI final project tasks

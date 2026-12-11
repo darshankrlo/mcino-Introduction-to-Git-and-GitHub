@@ -1,0 +1,8 @@
+$ git checkout main
+Switched to branch 'main'
+Your branch is up to date with 'origin/main'.
+$ git merge bug-fix-typo
+Updating 9a4752b..618835d
+Fast-forward
+ README.md | 1 +
+ 1 file changed, 1 insertion(+)
